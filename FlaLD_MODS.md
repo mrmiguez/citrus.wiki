@@ -10,7 +10,7 @@ pymods has the capability to return various linked data URI values along with te
 | sourceResource.collection | `mods:relatedItem[@type="host"]/*` | `MODSRecord.collection` | Parsed into `name`, `host`, and `_:id` attributes as appropriate. |
 | sourceResource.contributor | `mods:name/*` | `MODSRecord.names` | Only if not of 'Creator' or 'cre' role |
 | sourceResource.creator | `mods:name/*` | `MODSRecord.get_creators` |  |
-| sourceResource.date | any pymods date type | `MODSRecord.dates` |  |
+| sourceResource.date | _any pymods date type_ | `MODSRecord.dates` |  |
 | sourceResource.description | `mods:abstract` | `MODSRecord.abstract` |  |
 | sourceResource.extent | `mods:extent` | `MODSRecord.extent` |  |
 | sourceResource.format | `mods:form` | `MODSRecord.form` |  |
