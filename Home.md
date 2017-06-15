@@ -39,3 +39,6 @@ The transformation and plugin services to be run are defined in the citrus_confi
 ## Error logging
 
 ## Plug-in services
+
+* [`tgn_db`]()
+* [`thumbnail`]()
