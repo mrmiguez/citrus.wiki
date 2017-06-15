@@ -25,8 +25,8 @@ Transformation service to convert Dublin Core metadata into DPLA MAPv4 JSON-LD.
 | sourceResource.title | `dc:title` | `.get_element('.//{0}title'.format(dc))` |  |
 | sourceResource.type | `dc:type` | `.get_element('.//{0}type'.format(dc))` | Split on `;` delimiter |
 | webResource.fileFormat | _none_ | _none_ |  |
-| aggregation.dataProvider | _none_ | _none_ | Imported variable defined in citrus_config.CONFIG_DICT |
+| aggregation.dataProvider | _none_ | _none_ | Imported variable defined in `citrus_config.CONFIG_DICT` |
 | aggregation.intermediateProvider | _none_ | _none_ |  |
 | aggregation.isShownAt | _none_ | _none_ | Value of `PURL_match` captured from parsing `dc:identifier`s |
 | aggregation.preview | _none_ | _none_ | Returned value of `citrus.assets.thumbnail_service` |
-| aggregation.provider | _none_ | _none_ | Imported variable defined in citrus_config.PROVIDER |
+| aggregation.provider | _none_ | _none_ | Imported variable defined in `citrus_config.PROVIDER` |
