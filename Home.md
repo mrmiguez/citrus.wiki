@@ -2,28 +2,25 @@
 
 ## Files & purpose
 
-* citrus.py
-* citrus-run.py
-* citrus_config.py
+* `citrus.py` - defines the transformation scenarios
+* `citrus-run.py` - runs the citrus utility
+* `citrus_config.py` - configuration settings
+* `assets/` - additional services for thumbnails and reconciliation functions
 
 ## Configuring citrus
 
 The transformation and plugin services to be run are defined in the citrus_config.py file.
 
-CITRUS CONTROL VARIABLES
-
 `CONFIG_DICT` is the list of expected repox exports and requisite mappings
   Keys are shortened forms of repox export directories.  
-    
     They will be expanded by citrus-run using glob.glob(key*), so full names aren't required.
     They should be relatively descriptive to avoid collision with other sets.
   
   Values are tuples storing various run settings.  
-    
-    1. metadata prefix--Currently only 'dc', 'qdc', and 'mods' are supported.
-    2. dictionary of thumbnail service values
-    3. aggregation.dataProvider
-    4. aggregation.intermediateProvider
+  1. metadata prefix--Currently only 'dc', 'qdc', and 'mods' are supported.
+  2. dictionary of thumbnail service values
+  3. aggregation.dataProvider
+  4. aggregation.intermediateProvider
 
 `REPOX_EXPORT_DIR` is the path to the exported metadata. A default path is assigned when a repox data set is created (typically /repox/export). This path can be changed when data sets are exported manually.
 
