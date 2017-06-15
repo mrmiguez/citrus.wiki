@@ -14,13 +14,20 @@ CITRUS CONTROL VARIABLES
 
 `CONFIG_DICT` is the list of expected repox exports and requisite mappings
   Keys are shortened forms of repox export directories.
-      They will be expanded by citrus-run using glob.glob(key*), so full names aren't required.
-      They should be relatively descriptive to avoid collision with other sets.
+      
+    They will be expanded by citrus-run using glob.glob(key*), so full names aren't required.
+    
+    They should be relatively descriptive to avoid collision with other sets.
+  
   Values are tuples storing various run settings.
-      position 1: metadata prefix--Currently only 'dc', 'qdc', and 'mods' are supported.
-      position 2: dictionary of thumbnail service values
-      position 3: aggregation.dataProvider
-      position 4: aggregation.intermediateProvider
+      
+    position 1: metadata prefix--Currently only 'dc', 'qdc', and 'mods' are supported.
+    
+    position 2: dictionary of thumbnail service values
+    
+    position 3: aggregation.dataProvider
+    
+    position 4: aggregation.intermediateProvider
 
 `REPOX_EXPORT_DIR` is the path to the exported metadata. A default path is assigned when a repox data set is created (typically /repox/export). This path can be changed when data sets are exported manually.
 
