@@ -40,5 +40,5 @@ The transformation and plugin services to be run are defined in the citrus_confi
 
 ## Plug-in services
 
-* [`tgn_db`]()
-* [`thumbnail`]()
+* [`tgn_db`](https://github.com/mrmiguez/citrus/wiki/tgn_db)
+* [`thumbnail`](https://github.com/mrmiguez/citrus/wiki/thumbnail)
