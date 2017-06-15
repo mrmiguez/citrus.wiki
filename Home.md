@@ -42,6 +42,7 @@ Errors that may be encountered are logged in an error_DATE_.log file in the run 
 * Title
 * Rights
 * Identifier referencing the object in context
+
 will cause the record to be skipped and not included in the final JSON-LD document. Other errors can be logged but not pass the record out of the transformation.
 
 Details of the errors in the log file include the full OAI-PMH identifier, so errors can be tracked and corrected. 
