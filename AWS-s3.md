@@ -18,4 +18,13 @@ These credentials can be changed manually by editing the file: `find this`
 
 ### Interacting with buckets
 
+The s3 mode of the aws client has typical file manipulation tools:
+* `ls` listing bucket contents
+* `cp` copy to/from bucket
+* `mv` move file to/from bucket
+* `rm` delete file from bucket
+
+![aws-ls](https://user-images.githubusercontent.com/10052068/27643294-a6e5c0de-5bee-11e7-9ae6-9d9d625d4f0d.png)
+
+Copying a file to a bucket uses the pattern:
 `aws s3 cp <file> s3://<bucket-name>`
