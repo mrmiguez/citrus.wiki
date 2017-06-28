@@ -1,5 +1,17 @@
 # citrus wiki
 
+## Overview
+
+Collective Information Transformation and Reconciliation Utility Service (citrus) is a metadata aggregation and transformation tool for DPLA hubs. The program takes metadata collected by repox and transforms it DPLA MAPv4 compatible JSON-LD for ingest into the Digital Public Library of America.
+
+![fl-dpla tech stream](https://user-images.githubusercontent.com/10052068/27643929-6aa77f66-5bf0-11e7-8746-0b76c64f3286.png)
+
+citrus is written in Python 3. It is designed to be run on the same machine hosting repox.
+
+### Goals and future development
+
+The purpose and mission of citrus is to provide a tool that allows for flexible and automatic metadata transformation for metadata aggregators.
+
 ## Files & purpose
 
 * `citrus.py` - defines the transformation scenarios
@@ -28,7 +40,9 @@ The transformation and plugin services to be run are defined in the citrus_confi
 
 `PRETTY_PRINT` Pretty print resulting JSON-LD? Setting this to `False` can reduce the size of the resulting document by up to a third. `True` is preferred only for non-production tasks (debugging and testing).
 
-`PROVIDER`
+`PROVIDER` i.e. the name of the DPLA hub.
+
+`VERBOSE` Setting this to `True` will print to the terminal window the OAI-ID of the record currently being processed.
 
 ## citrus transformation methods
 
@@ -43,7 +57,7 @@ Errors that may be encountered are logged in an error_DATE_.log file in the run 
 * Rights
 * Identifier referencing the object in context
 
-will cause the record to be skipped and not included in the final JSON-LD document. Other errors can be logged but not pass the record out of the transformation.
+will cause the record to be skipped and not included in the final JSON-LD document. Other errors may be logged that do not pass the record out of the transformation.
 
 Details of the errors in the log file include the full OAI-PMH identifier, so errors can be tracked and corrected. 
 
