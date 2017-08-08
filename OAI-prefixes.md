@@ -7,5 +7,5 @@ This table collects all OAI prefixes currently in use:
 | oai:lib.fsu.edu | FSU | Repox |
 | oai:uofm.library | UM | Repox |
 | oai:dpsobek | FIU | dPanther |
-|  | UM |  |
-| fsu.digital.flvc.org | FSU | DigiNole |
+| oai:merrick.library.miami.edu | UM | UM Libraries Digital Collections |
+| oai:fsu.digital.flvc.org | FSU | DigiNole |
