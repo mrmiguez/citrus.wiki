@@ -14,7 +14,7 @@ The first step is to configure the CLI client with your s3 credentials. These wi
 * `Default region name` should be left empty
 * `Default output format` should be left empty
 
-These credentials can be changed manually by editing the file: `find this`
+These credentials can be changed manually by editing the files: `~/.aws/config/config` & `~/.aws/credentials/credentials`
 
 ### Interacting with buckets
 
